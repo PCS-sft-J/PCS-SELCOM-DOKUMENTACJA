@@ -1,13 +1,8 @@
 # Diagnostyka
 
-Ustalanie przyczyn problemów z działaniem systemu.
-
-## Zakres rozdziału
-
-| Strona | Co wyjaśni |
+| Strona | Co wyjaśnia |
 | --- | --- |
-| Logi | Gdzie się znajdują, jak je czytać i jak długo są przechowywane |
-| Typowe błędy | Objaw, przyczyna, sposób sprawdzenia i rozwiązanie |
-| Dane do zgłoszenia serwisowego | Co zebrać i jakie poufne dane usunąć przed wysłaniem |
-
-Strony tego rozdziału są w przygotowaniu.
+| [Metoda diagnozy](metoda.md) | Jak systematycznie dojść do przyczyny |
+| [Logi](logi.md) | Jak czytać i chronić dzienniki |
+| [Typowe błędy](typowe-bledy.md) | Objawy, kontrole i rozwiązania |
+| [Dane do zgłoszenia](zgloszenie.md) | Co przekazać wsparciu |

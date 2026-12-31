@@ -1,15 +1,31 @@
-# Moduły
+# Obszary pracy w systemie ERP
 
-Każdy moduł otrzyma osobny podrozdział o tym samym układzie, dzięki czemu informacje zawsze znajdziesz w tym samym miejscu.
+> **Opis ogólny.** Strona przedstawia rozwiązania typowe dla systemów ERP. Dostępność funkcji, nazwy i uprawnienia w Twojej instancji SELCOM mogą być inne.
 
-## Zakres rozdziału
+System ERP łączy dane i procesy firmy. Dokument wprowadzony w jednym obszarze może być użyty w kolejnych, bez ponownego przepisywania.
 
-| Strona | Co wyjaśni |
+Rozdział wyjaśnia typowe obszary ERP. Nie jest listą modułów dostępnych w SELCOM ani opisem ich licencji.
+
+| Obszar | Główne zadania |
 | --- | --- |
-| Przeznaczenie | Do czego służy moduł, komu pomaga i z czym współpracuje |
-| Zanim zaczniesz | Jakie uprawnienia, licencja i dane są potrzebne |
-| Opis ekranów | Co oznaczają pola, przyciski i statusy |
-| Zadania krok po kroku | Jak wykonać każde zadanie i po czym poznać, że się udało |
-| Typowe problemy | Komunikaty, ich przyczyny i rozwiązania |
+| [Kontrahenci](kontrahenci.md) | Dane klientów i dostawców |
+| [Produkty i usługi](produkty.md) | Kartoteki, jednostki, ceny i stawki |
+| [Sprzedaż](sprzedaz.md) | Oferty, zamówienia, faktury i korekty |
+| [Zakupy](zakupy.md) | Zapotrzebowania, zamówienia i faktury kosztowe |
+| [Magazyn](magazyn.md) | Przyjęcia, wydania, stany i inwentaryzacja |
+| [Finanse i rozrachunki](finanse.md) | Płatności, należności i zobowiązania |
+| [Księgowość](ksiegowosc.md) | Dekrety, okresy i zestawienia |
+| [Środki trwałe](srodki-trwale.md) | Ewidencja majątku i amortyzacja |
+| [Kadry i płace](kadry.md) | Pracownicy, czas pracy i wynagrodzenia |
+| [Relacje z klientami](crm.md) | Kontakty, szanse sprzedaży i zadania |
+| [Raporty i analizy](raporty.md) | Zestawienia, wskaźniki i eksport |
 
-Strony tego rozdziału są w przygotowaniu.
+## Jak obszary współpracują
+
+1. Kontrahent i produkt trafiają do oferty lub zamówienia.
+2. Zamówienie prowadzi do wydania towaru i faktury.
+3. Faktura tworzy należność.
+4. Wpłata rozlicza należność.
+5. Księgowość i raporty korzystają z zatwierdzonych danych.
+
+Błąd w kartotece może więc przenieść się na wiele dokumentów. Pełny przebieg opisuje rozdział [Procesy](../procesy/index.md).

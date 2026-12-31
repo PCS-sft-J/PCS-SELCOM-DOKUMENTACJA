@@ -1,14 +1,11 @@
 # Administracja
 
-Bieżące utrzymanie działającego systemu.
-
-## Zakres rozdziału
-
-| Strona | Co wyjaśni |
+| Strona | Co wyjaśnia |
 | --- | --- |
-| Konfiguracja | Ustawienia, ich znaczenie, wartości domyślne i sposób zmiany |
-| Użytkownicy i uprawnienia | Zakładanie kont, role, nadawanie i odbieranie dostępu |
-| Zarządzanie licencjami | Przypisywanie i kontrola licencji modułów |
-| Kopie zapasowe i odtwarzanie | Co kopiować, jak często i jak sprawdzić odtworzenie |
-
-Strony tego rozdziału są w przygotowaniu.
+| [Konfiguracja](konfiguracja.md) | Bezpieczne wprowadzanie i dokumentowanie zmian |
+| [Użytkownicy i uprawnienia](uzytkownicy.md) | Konta, role i przeglądy dostępu |
+| [Zarządzanie licencjami](licencje.md) | Ewidencja, terminy i limity |
+| [Kopie zapasowe i odtwarzanie](kopie.md) | Plan kopii i testy odtworzenia |
+| [Monitoring i konserwacja](monitoring.md) | Bieżąca kontrola i regularne czynności |
+| [Bezpieczeństwo](bezpieczenstwo.md) | Ochrona instancji i reakcja na incydent |
+| [Ochrona danych](ochrona-danych.md) | Dane osobowe, dostęp i retencja |

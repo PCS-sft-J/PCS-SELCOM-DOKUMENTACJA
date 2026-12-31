@@ -1,12 +1,7 @@
 # Architektura
 
-Budowa systemu z perspektywy developera.
-
-## Zakres rozdziału
-
-| Strona | Co wyjaśni |
+| Strona | Co wyjaśnia |
 | --- | --- |
-| Podział na moduły | Odpowiedzialność modułów i zależności między nimi |
-| Przepływ danych | Droga żądania od interfejsu do bazy i z powrotem |
-
-Strony tego rozdziału są w przygotowaniu.
+| [Warstwy i moduły](moduly.md) | Podział odpowiedzialności w systemie ERP |
+| [Przepływ danych](przeplyw.md) | Drogę żądania i zapis transakcji |
+| [Model danych](model-danych.md) | Kartoteki, dokumenty, statusy i historię |

@@ -1,13 +1,9 @@
 # Integracje
 
-Łączenie SELCOM z systemami zewnętrznymi.
-
-## Zakres rozdziału
-
-| Strona | Co wyjaśni |
+| Strona | Co wyjaśnia |
 | --- | --- |
-| Uwierzytelnianie | Uzyskanie dostępu i bezpieczne przechowywanie danych logowania |
-| Dostępne interfejsy | Operacje, parametry, przykłady żądań i odpowiedzi |
-| Obsługa błędów | Kody odpowiedzi, ponawianie i postępowanie przy awarii |
-
-Strony tego rozdziału są w przygotowaniu.
+| [Projektowanie integracji](projektowanie.md) | Wybór sposobu wymiany i odpowiedzialności |
+| [Uwierzytelnianie](uwierzytelnianie.md) | Ochronę dostępu między systemami |
+| [Interfejsy API](api.md) | Zasady żądań, odpowiedzi i wersji |
+| [Import i eksport plików](pliki.md) | Wymianę CSV, XML i innych plików |
+| [Obsługa błędów](bledy.md) | Ponowienia, duplikaty i uzgadnianie |

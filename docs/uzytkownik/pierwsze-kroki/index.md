@@ -1,16 +1,12 @@
 # Pierwsze kroki
 
-Podstawy potrzebne do rozpoczęcia pracy w SELCOM.
+Podstawy potrzebne do rozpoczęcia pracy w SELCOM. Nowym osobom polecamy czytanie stron w podanej kolejności.
 
-## Zakres rozdziału
-
-| Strona | Co wyjaśni |
+| Strona | Co wyjaśnia |
 | --- | --- |
-| [Logowanie](logowanie.md) | Skąd wziąć dane do logowania, jak się zalogować, jak sprawdzić adres i co zrobić, gdy logowanie się nie udaje |
-| Wylogowanie | Jak bezpiecznie zakończyć pracę |
-| Układ ekranu i menu | Z czego składa się ekran, jak przechodzić między modułami i wracać do poprzedniego widoku |
-| Praca z listami | Jak znaleźć rekord, otworzyć szczegóły i wykonać akcję na wybranym wierszu |
-| Praca z formularzami | Które pola są wymagane, jak zapisać dane i co oznaczają komunikaty walidacji |
-| Ustawienia konta | Co użytkownik może zmienić samodzielnie, a co zmienia administrator |
-
-Pozycje bez linku są w przygotowaniu.
+| [Logowanie](logowanie.md) | Dane do logowania, właściwy adres i rozwiązywanie problemów |
+| [Układ ekranu i menu](uklad-ekranu.md) | Części ekranu, rodzaje widoków i nawigacja |
+| [Praca z listami](listy.md) | Wyszukiwanie, filtrowanie, akcje i eksport |
+| [Praca z formularzami](formularze.md) | Wypełnianie pól, zapis, walidacja i statusy |
+| [Ustawienia konta](ustawienia-konta.md) | Hasło, preferencje i zmiany wykonywane przez administratora |
+| [Wylogowanie](wylogowanie.md) | Bezpieczne zakończenie pracy |

@@ -1,16 +1,14 @@
 # Wdrożenie
 
-Przygotowanie środowiska i uruchomienie SELCOM.
+Rozdział prowadzi od planu do sprawdzonej, gotowej do pracy instancji.
 
-## Zakres rozdziału
-
-| Strona | Co wyjaśni |
+| Strona | Co wyjaśnia |
 | --- | --- |
-| [Wymagania sprzętowe](wymagania-sprzetowe.md) | Minimalny procesor, pamięć i dysk oraz sposób ich sprawdzenia |
-| Baza danych | Wspierany silnik, wersja, uprawnienia i przygotowanie bazy |
-| Sieć i certyfikaty | Porty, połączenia wychodzące, HTTPS i certyfikaty |
-| Instalacja | Pełna procedura od pobrania pakietu do uruchomienia |
-| Sprawdzenie po instalacji | Lista kontrolna potwierdzająca poprawne działanie |
-| Aktualizacja i wycofanie zmian | Przygotowanie, aktualizacja i powrót do poprzedniej wersji |
-
-Pozycje bez linku są w przygotowaniu.
+| [Planowanie wdrożenia](planowanie.md) | Zakres, role, etapy i kryteria odbioru |
+| [Wymagania sprzętowe](wymagania-sprzetowe.md) | Minimalny i zalecany sprzęt |
+| [Baza danych](baza-danych.md) | Przygotowanie, uprawnienia i utrzymanie |
+| [Sieć i certyfikaty](siec.md) | Adresy, zapora, HTTPS i połączenia wychodzące |
+| [Instalacja](instalacja.md) | Przebieg instalacji i dokumentowanie zmian |
+| [Migracja danych](migracja.md) | Przeniesienie danych z poprzedniego systemu |
+| [Sprawdzenie po instalacji](sprawdzenie.md) | Testy przed przekazaniem użytkownikom |
+| [Aktualizacja i wycofanie](aktualizacja.md) | Bezpieczna zmiana wersji |
