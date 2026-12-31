@@ -17,8 +17,8 @@ Wymagania dotyczą maszyny, na której działa instancja SELCOM, a nie komputer�
 | --- | --- | --- |
 | Procesor Intel | Core i5-10400 lub nowszy, co najmniej 6 rdzeni | Core i5-12400 lub nowszy |
 | Procesor AMD | Ryzen 5 3600 lub nowszy, co najmniej 6 rdzeni i 12 wątków | Ryzen 5 5600 lub nowszy |
-| Pamięć RAM | 8 GB | Nie określono |
-| Dysk | 250 GB | Nie określono |
+| Pamięć RAM | 8 GB | 16 GB |
+| Dysk | 250 GB | 500 GB |
 
 Wystarczy jeden z podanych procesorów: Intel albo AMD.
 
@@ -79,7 +79,7 @@ Get-CimInstance Win32_Processor |
 
 ### Pojemność dysku
 
-Producenci dysków liczą 1 GB jako miliard bajtów, a Windows używa większej jednostki. Dlatego dysk sprzedawany jako 250 GB ma w Windows około 233 GB. To prawidłowy wynik.
+Producenci dysków liczą 1 GB jako miliard bajtów, a Windows używa większej jednostki. Dlatego dysk sprzedawany jako 250 GB ma w Windows około 233 GB, a dysk 500 GB około 466 GB. To prawidłowy wynik.
 
 ## Lista kontrolna
 

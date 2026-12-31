@@ -6,7 +6,8 @@
 
 - [Podręcznik użytkownika](uzytkownik/index.md)
 - [Pierwsze kroki](uzytkownik/pierwsze-kroki/index.md)
-  - [Logowanie i wylogowanie]()
+  - [Logowanie](uzytkownik/pierwsze-kroki/logowanie.md)
+  - [Wylogowanie]()
   - [Układ ekranu i menu]()
   - [Praca z listami]()
   - [Praca z formularzami]()
