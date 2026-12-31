@@ -1,0 +1,60 @@
+# Spis treści
+
+[Strona główna](index.md)
+
+# Dla klientów i użytkowników
+
+- [Podręcznik użytkownika](uzytkownik/index.md)
+- [Pierwsze kroki](uzytkownik/pierwsze-kroki/index.md)
+  - [Logowanie i wylogowanie]()
+  - [Układ ekranu i menu]()
+  - [Praca z listami]()
+  - [Praca z formularzami]()
+  - [Ustawienia konta]()
+- [Moduły](uzytkownik/moduly/index.md)
+- [Licencje i plany](uzytkownik/licencje/index.md)
+  - [Plany i ich zakres]()
+  - [Sprawdzanie licencji modułu]()
+  - [Aktywacja licencji]()
+  - [Problemy z licencją]()
+- [Pomoc](uzytkownik/pomoc/index.md)
+  - [Najczęstsze pytania]()
+  - [Komunikaty i błędy]()
+  - [Zgłaszanie problemu]()
+  - [Słownik pojęć]()
+
+# Dla informatyków
+
+- [Wdrożenie](techniczna/wdrozenie/index.md)
+  - [Wymagania sprzętowe](techniczna/wdrozenie/wymagania-sprzetowe.md)
+  - [Baza danych]()
+  - [Sieć i certyfikaty]()
+  - [Instalacja]()
+  - [Sprawdzenie po instalacji]()
+  - [Aktualizacja i wycofanie zmian]()
+- [Administracja](techniczna/administracja/index.md)
+  - [Konfiguracja]()
+  - [Użytkownicy i uprawnienia]()
+  - [Zarządzanie licencjami]()
+  - [Kopie zapasowe i odtwarzanie]()
+- [Diagnostyka](techniczna/diagnostyka/index.md)
+  - [Logi]()
+  - [Typowe błędy]()
+  - [Dane do zgłoszenia serwisowego]()
+
+# Dla developerów
+
+- [Wprowadzenie techniczne](techniczna/index.md)
+- [Architektura](techniczna/architektura/index.md)
+  - [Podział na moduły]()
+  - [Przepływ danych]()
+- [Rozwój modułów](techniczna/rozwoj/index.md)
+  - [Środowisko developerskie]()
+  - [Widoki i nawigacja]()
+  - [Formularze i walidacja]()
+  - [Listy danych]()
+  - [Testy i publikacja]()
+- [Integracje](techniczna/integracje/index.md)
+  - [Uwierzytelnianie]()
+  - [Dostępne interfejsy]()
+  - [Obsługa błędów]()

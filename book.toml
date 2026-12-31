@@ -1,0 +1,26 @@
+[book]
+title = "Dokumentacja SELCOM"
+description = "Dokumentacja i instrukcje dotyczące systemu SELCOM i jego modułów"
+language = "pl"
+src = "docs"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-css = ["motyw/selcom.css"]
+additional-js = ["motyw/selcom.js"]
+git-repository-url = "https://github.com/PCS-sft-J/PCS-SELCOM-DOKUMENTACJA"
+site-url = "/PCS-SELCOM-DOKUMENTACJA/"
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.search]
+limit-results = 20
+use-boolean-and = true
+boost-title = 3

@@ -1,0 +1,31 @@
+:root { --content-max-width: 860px; --sidebar-target-width: 300px; }
+
+html { font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif; }
+
+.light {
+  --bg: #ffffff;
+  --fg: #1f2937;
+  --sidebar-bg: #f8fafc;
+  --sidebar-fg: #334155;
+  --sidebar-non-existant: #94a3b8;
+  --sidebar-active: #1d4ed8;
+  --sidebar-spacer: #e2e8f0;
+  --links: #1d4ed8;
+  --table-border-color: #e2e8f0;
+  --table-header-bg: #f1f5f9;
+  --table-alternate-bg: #ffffff;
+}
+
+.content main { line-height: 1.7; }
+.content h1 { font-size: 2.2em; margin-block-start: 0.5em; }
+.content h2 { margin-block-start: 2em; }
+.content table { width: 100%; margin-inline: 0; }
+.content td, .content th { text-align: start; padding: 10px 14px; }
+.content img { border: 1px solid var(--table-border-color); border-radius: 8px; }
+
+.sidebar .part-title { font-size: 0.8em; letter-spacing: 0.03em; margin-block-start: 1.6em; }
+
+.karty { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 28px 0; }
+.content a.karta { display: block; padding: 20px; border: 1px solid var(--table-border-color); border-radius: 12px; color: var(--fg); text-decoration: none; }
+.content a.karta:hover, .content a.karta:focus-visible { border-color: var(--links); }
+.karta strong { display: block; margin-bottom: 6px; color: var(--links); font-size: 1.1em; }
